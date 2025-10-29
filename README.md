@@ -51,16 +51,6 @@ It aired from **2009 to 2020** and follows the hilarious and heartwarming lives 
 
 ---
 
-### Sample Code Block  
-
-```python
-def favorite_show():
-    return "Modern Family is hilarious and heartwarming!"
-print(favorite_show())
-```
-
----
-
 ### Task List  
 
 - [x] Watch all 11 seasons  
